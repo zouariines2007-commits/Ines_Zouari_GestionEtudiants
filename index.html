@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestion des étudiants</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <h1>Gestion des étudiants</h1>
+        <p>Application de gestion des étudiants</p>
+    </header>
+
+    <main>
+
+        <!-- Formulaire d'ajout et de modification -->
+        <section class="panneau">
+            <h2>Ajouter un étudiant</h2>
+
+            <div class="formulaire">
+
+                <div class="champ">
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" placeholder="Ex. Ben Ali">
+                </div>
+
+                <div class="champ">
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" placeholder="Ex. Ahmed">
+                </div>
+
+                <div class="champ">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" placeholder="Ex. exemple@gmail.com">
+                </div>
+
+                <div class="champ">
+                    <label for="filiere">Filière :</label>
+                    <input type="text" id="filiere" placeholder="Ex. Informatique">
+                </div>
+
+            </div>
+
+            <button type="button" id="btnAjouter">
+                Ajouter
+            </button>
+
+            <button type="button" id="btnAnnuler" class="btnAnnuler" hidden>
+                Annuler
+            </button>
+
+            <p id="message" aria-live="polite"></p>
+        </section>
+
+        <!-- Statistiques -->
+        <section class="statistiques">
+            <article class="carte">
+                <h3>Nombre d'étudiants</h3>
+                <p id="nbEtudiants">0</p>
+            </article>
+        </section>
+
+        <!-- Liste des étudiants -->
+        <section class="panneau">
+
+            <h2>Liste des étudiants</h2>
+
+            <!-- Recherche et filtres -->
+            <div class="outils">
+
+                <div class="champ">
+                    <label for="recherche">Recherche :</label>
+                    <input
+                        type="text"
+                        id="recherche"
+                        placeholder="Rechercher un étudiant..."
+                    >
+                </div>
+
+                <div class="champ">
+                    <label for="filtreFiliere">Filtrer par filière :</label>
+                    <select id="filtreFiliere">
+                        <option value="tous">Toutes les filières</option>
+                    </select>
+                </div>
+
+                <div class="champ">
+                    <label for="triEtudiants">Trier par :</label>
+                    <select id="triEtudiants">
+                        <option value="nomAsc">Nom (A - Z)</option>
+                        <option value="nomDesc">Nom (Z - A)</option>
+                        <option value="prenomAsc">Prénom (A - Z)</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- Tableau -->
+            <div class="table-responsive">
+
+                <table id="tableEtudiants">
+
+                    <thead>
+                        <tr>
+                            <th>Nom</th>
+                            <th>Prénom</th>
+                            <th>Email</th>
+                            <th>Filière</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listeEtudiants">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="aucunEtudiant">Aucun étudiant trouvé.</p>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
