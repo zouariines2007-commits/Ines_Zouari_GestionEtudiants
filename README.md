@@ -38,10 +38,15 @@ Le projet est réalisé avec HTML, CSS et JavaScript.
 
 - **Difficulté :** Manipuler les éléments HTML avec JavaScript.  
   **Solution :** Utiliser les méthodes DOM comme `getElementById()` et `createElement()`.
+Application publiée avec GitHub Pages :
 
-- **Difficulté :** Conserver les données après le rechargement de la page.  
-  **Solution :** Utiliser `localStorage` avec `JSON.stringify()` et `JSON.parse()`.
+[Voir l'application en ligne](https://zouariines2007-commits.github.io/Ines_Zouari_GestionEtudiants/)
 
-## 6. Lien du projet
 
-Application publiée avec GitHub Pages : à compléter après la publication.
+
+
+
+
+
+
+
