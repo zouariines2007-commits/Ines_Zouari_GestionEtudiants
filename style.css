@@ -1,0 +1,276 @@
+
+/* --------------------------------
+   Partie 1 - Réinitialisation
+--------------------------------- */
+
+* {
+    box-sizing: border-box;
+}
+
+/* --------------------------------
+   Partie 2 - Style général
+--------------------------------- */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* --------------------------------
+   Partie 3 - En-tête
+--------------------------------- */
+
+header {
+    background-color: #173b63;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* --------------------------------
+   Partie 4 - Contenu principal
+--------------------------------- */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* --------------------------------
+   Partie 5 - Panneaux
+--------------------------------- */
+
+.panneau {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.panneau h2 {
+    color: #173b63;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* --------------------------------
+   Partie 6 - Formulaire
+--------------------------------- */
+
+.formulaire {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.champ {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: white;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2878c8;
+}
+
+/* --------------------------------
+   Partie 7 - Boutons
+--------------------------------- */
+
+button {
+    background-color: #2878c8;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 3px;
+}
+
+button:hover {
+    background-color: #173b63;
+}
+
+.btnAnnuler {
+    background-color: #777;
+}
+
+.btnAnnuler:hover {
+    background-color: #555;
+}
+
+.btnModifier {
+    background-color: #e39b21;
+}
+
+.btnModifier:hover {
+    background-color: #bd7910;
+}
+
+.btnSupprimer {
+    background-color: #d94343;
+}
+
+.btnSupprimer:hover {
+    background-color: #a92525;
+}
+
+/* --------------------------------
+   Partie 8 - Messages
+--------------------------------- */
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.succes {
+    color: green;
+}
+
+.erreur {
+    color: red;
+}
+
+/* --------------------------------
+   Partie 9 - Statistiques
+--------------------------------- */
+
+.statistiques {
+    margin-bottom: 25px;
+}
+
+.carte {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.carte h3 {
+    color: #173b63;
+    margin-top: 0;
+}
+
+.carte p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2878c8;
+    margin-bottom: 0;
+}
+
+/* --------------------------------
+   Partie 10 - Recherche et filtres
+--------------------------------- */
+
+.outils {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 15px;
+    align-items: end;
+}
+
+/* --------------------------------
+   Partie 11 - Tableau
+--------------------------------- */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #173b63;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f5f8;
+}
+
+#aucunEtudiant {
+    display: none;
+    text-align: center;
+    color: #777;
+    margin-top: 20px;
+}
+
+/* --------------------------------
+   Partie 12 - Responsive
+--------------------------------- */
+
+@media (max-width: 750px) {
+
+    main {
+        width: 95%;
+    }
+
+    .panneau {
+        padding: 15px;
+    }
+
+    .formulaire {
+        grid-template-columns: 1fr;
+    }
+
+    .outils {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 7px;
+    }
+
+    button {
+        padding: 9px 12px;
+    }
+}
